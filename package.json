@@ -1,0 +1,28 @@
+{
+  "name": "top-mcp-builders",
+  "version": "1.0.0",
+  "description": "Ranking of developers building MCP (Model Context Protocol) servers worldwide. Updated daily.",
+  "main": "scripts/generate.js",
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "generate:dry": "node scripts/generate.js --dry-run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yedanyagamiai-cmd/top-mcp-builders"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ranking",
+    "developers",
+    "ai-agents",
+    "claude",
+    "smithery"
+  ],
+  "author": "yedanyagamiai",
+  "license": "MIT",
+  "dependencies": {
+    "octokit": "^4.1.0"
+  }
+}
